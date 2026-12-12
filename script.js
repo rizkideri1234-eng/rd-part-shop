@@ -30,7 +30,7 @@ const sampleProducts = [
         category: "Part Motor",
         price: 175000,
         description: "Handle rem aftermarket berkualitas.",
-        image: "images/handle-rem.jpg"
+        image: "handle-rem.jpg"
     },
     {
         id: 2,
@@ -38,7 +38,7 @@ const sampleProducts = [
         category: "Aksesori",
         price: 350000,
         description: "Komponen untuk merubah tampilan menjadi lebih elegan.",
-        image: "images/cover-carbon.jpg"
+        image: "cover-carbon.jpg"
     },
     {
         id: 3,
@@ -46,7 +46,7 @@ const sampleProducts = [
         category: "Kelistrikan",
         price: 200000,
         description: "Lampu LED dengan pencahayaan optimal.",
-        image: "images/lampu-led.jpg"
+        image: "lampu-led.jpg"
     },
     {
         id: 4,
@@ -54,7 +54,7 @@ const sampleProducts = [
         category: "Aksesori",
         price: 125000,
         description: "Spion motor model sporty.",
-        image: "images/spion.jpg"
+        image: "spion.jpg"
     }
 ];
 
