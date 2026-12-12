@@ -2,6 +2,7 @@
 /* =====================================
    RD PART SHOP
    NEON BLUE - RED - DARK NAVY
+   KATALOG TANPA FOTO PRODUK
 ===================================== */
 
 :root {
@@ -117,9 +118,9 @@ nav a:hover {
     background:
         linear-gradient(
             90deg,
-            rgba(5,11,22,.96) 5%,
-            rgba(5,11,22,.80) 40%,
-            rgba(5,11,22,.20) 100%
+            rgba(5,11,22,.95) 5%,
+            rgba(5,11,22,.75) 45%,
+            rgba(5,11,22,.15) 100%
         ),
         url("nav.png")
         center 55% / cover no-repeat;
@@ -129,8 +130,6 @@ nav a:hover {
 
 .hero-content {
     max-width: 650px;
-    position: relative;
-    z-index: 2;
 }
 
 .hero-label,
@@ -338,7 +337,7 @@ nav a:hover {
     gap: 20px;
 }
 
-/* PRODUCT CARD */
+/* PRODUCT CARD TANPA FOTO */
 
 .product-card {
     background: var(--bg-card);
@@ -355,29 +354,26 @@ nav a:hover {
     box-shadow: 0 5px 20px rgba(0,191,255,.12);
 }
 
+/* SEMBUNYIKAN FOTO PRODUK */
+
 .product-image {
-    width: 100%;
-    height: 190px;
-    display: block;
-    object-fit: contain;
-    object-position: center;
-    padding: 12px;
-    background: #0B1422;
-    border-bottom: 1px solid var(--border);
-    transition: .3s;
+    display: none !important;
 }
 
-.product-card:hover .product-image {
-    transform: scale(1.04);
+.product-card img {
+    display: none !important;
 }
+
+/* PRODUCT INFO */
 
 .product-info {
-    padding: 18px;
+    padding: 22px;
 }
 
 .product-card h3 {
-    font-size: 16px;
+    font-size: 17px;
     margin-bottom: 12px;
+    color: var(--white);
 }
 
 .product-card .category {
@@ -392,7 +388,7 @@ nav a:hover {
 
 .product-card .price {
     color: var(--red);
-    font-size: 19px;
+    font-size: 20px;
     font-weight: bold;
     margin-bottom: 10px;
 }
@@ -403,6 +399,8 @@ nav a:hover {
     line-height: 1.6;
     margin-bottom: 15px;
 }
+
+/* DELETE BUTTON */
 
 .delete-btn {
     width: 100%;
@@ -487,11 +485,7 @@ nav a:hover {
 /* UPLOAD FOTO */
 
 .upload-area {
-    border: 2px dashed var(--blue);
-    background: rgba(0,191,255,.04);
-    border-radius: 9px;
-    padding: 20px;
-    text-align: center;
+    display: none !important;
 }
 
 .upload-area input {
@@ -499,41 +493,15 @@ nav a:hover {
 }
 
 .upload-label {
-    display: flex !important;
-    flex-direction: column;
-    align-items: center;
-    gap: 8px;
-    cursor: pointer;
+    display: none !important;
 }
 
 .upload-icon {
-    font-size: 35px;
-}
-
-.upload-label strong {
-    color: var(--blue);
-}
-
-.upload-label small {
-    color: var(--muted);
-    font-weight: normal;
+    display: none;
 }
 
 .image-preview {
-    display: block;
-    width: 180px;
-    max-width: 100%;
-    height: 150px;
-    margin: 15px auto 0;
-    object-fit: contain;
-    background: var(--bg-input);
-    border: 1px solid var(--blue);
-    border-radius: 8px;
-    padding: 5px;
-}
-
-.image-preview[hidden] {
-    display: none;
+    display: none !important;
 }
 
 /* SUBMIT */
@@ -640,9 +608,8 @@ footer h3 {
     }
 
     .hero {
-        min-height: 400px;
+        min-height: 360px;
         padding: 40px 6%;
-        background-position: 58% center;
     }
 
     .container {
@@ -670,11 +637,6 @@ footer h3 {
     .product-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 12px;
-    }
-
-    .product-image {
-        height: 145px;
-        padding: 8px;
     }
 
     .product-info {
