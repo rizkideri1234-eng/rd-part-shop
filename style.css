@@ -121,7 +121,7 @@ nav a:hover {
             rgba(5,11,22,.80) 40%,
             rgba(5,11,22,.20) 100%
         ),
-        url("images/nav.png")
+        url("nav.png")
         center 55% / cover no-repeat;
 
     border-bottom: 1px solid var(--border);
