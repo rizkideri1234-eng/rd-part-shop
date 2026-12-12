@@ -1,0 +1,303 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>RD PART SHOP | Sparepart Motor</title>
+
+    <meta name="description" content="RD PART SHOP menyediakan berbagai sparepart dan aksesoris motor berkualitas.">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- TOPBAR -->
+    <div class="topbar">
+        <span>WELCOME TO RD PART SHOP</span>
+        <span>MOTORCYCLE PARTS & ACCESSORIES</span>
+    </div>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <a href="#beranda" class="brand">
+            <img src="logo-rd.png" alt="Logo RD PART SHOP">
+
+            <div class="brand-text">
+                <h2>RD PART SHOP</h2>
+                <span>SPAREPART & ACCESSORIES</span>
+            </div>
+        </a>
+
+        <nav>
+            <a href="#beranda">Beranda</a>
+            <a href="#kategori">Kategori</a>
+            <a href="#produk">Produk</a>
+            <a href="#tambah">Tambah Produk</a>
+        </nav>
+
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="beranda">
+
+        <div class="hero-content">
+
+            <span class="hero-label">
+                MOTORCYCLE PARTS SPECIALIST
+            </span>
+
+            <h1>
+                FIND YOUR<br>
+                <span>BEST PARTS.</span>
+            </h1>
+
+            <p>
+                Temukan berbagai pilihan sparepart dan aksesoris
+                motor berkualitas untuk kebutuhan kendaraanmu.
+                Belanja kebutuhan motor lebih mudah bersama
+                RD PART SHOP.
+            </p>
+
+            <a href="#produk" class="btn">
+                JELAJAHI PRODUK →
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- KATEGORI -->
+    <section class="container category-section" id="kategori">
+
+        <div class="section-heading">
+            <div>
+                <span class="section-label">PILIH KEBUTUHANMU</span>
+                <h2>Kategori Produk</h2>
+                <p>Temukan sparepart berdasarkan kategori.</p>
+            </div>
+        </div>
+
+        <div class="category-grid">
+
+            <button class="category-card" data-category="Part Motor">
+                <span class="category-icon">⚙</span>
+                <h3>Part Motor</h3>
+                <p>Komponen mesin dan kendaraan</p>
+            </button>
+
+            <button class="category-card" data-category="Aksesori">
+                <span class="category-icon">🏍</span>
+                <h3>Aksesori</h3>
+                <p>Aksesoris motor keren</p>
+            </button>
+
+            <button class="category-card" data-category="Body Motor">
+                <span class="category-icon">🔧</span>
+                <h3>Body Motor</h3>
+                <p>Komponen body motor</p>
+            </button>
+
+            <button class="category-card" data-category="Kelistrikan">
+                <span class="category-icon">💡</span>
+                <h3>Kelistrikan</h3>
+                <p>Lampu dan komponen listrik</p>
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- PRODUK -->
+    <section class="container product-section" id="produk">
+
+        <div class="section-heading">
+
+            <div>
+                <span class="section-label">KOLEKSI RD PART SHOP</span>
+                <h2>Produk Kami</h2>
+                <p>Pilihan sparepart dan aksesoris motor.</p>
+            </div>
+
+            <span class="product-count" id="productCount">
+                0 Produk
+            </span>
+
+        </div>
+
+        <!-- SEARCH -->
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="searchProduct"
+                placeholder="Cari nama sparepart motor..."
+            >
+
+            <span>⌕</span>
+
+        </div>
+
+        <!-- FILTER -->
+        <div class="filter-list">
+
+            <button class="filter-btn active" data-category="Semua">
+                Semua
+            </button>
+
+            <button class="filter-btn" data-category="Part Motor">
+                Part Motor
+            </button>
+
+            <button class="filter-btn" data-category="Aksesori">
+                Aksesori
+            </button>
+
+            <button class="filter-btn" data-category="Body Motor">
+                Body Motor
+            </button>
+
+            <button class="filter-btn" data-category="Kelistrikan">
+                Kelistrikan
+            </button>
+
+        </div>
+
+        <!-- PRODUCT GRID -->
+        <div class="product-grid" id="productList"></div>
+
+    </section>
+
+    <!-- TAMBAH PRODUK -->
+    <section class="container" id="tambah">
+
+        <div class="form-section">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">MANAJEMEN KATALOG</span>
+                    <h2>Tambah Produk</h2>
+                    <p>Masukkan informasi produk baru RD PART SHOP.</p>
+                </div>
+            </div>
+
+            <form id="productForm">
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="name">Nama Produk</label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            placeholder="Contoh: Handle Rem CNC"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="category">Kategori</label>
+
+                        <select id="category" required>
+                            <option value="">Pilih Kategori</option>
+                            <option value="Part Motor">Part Motor</option>
+                            <option value="Aksesori">Aksesori</option>
+                            <option value="Body Motor">Body Motor</option>
+                            <option value="Kelistrikan">Kelistrikan</option>
+                            <option value="Lainnya">Lainnya</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="price">Harga Produk (Rp)</label>
+
+                        <input
+                            type="number"
+                            id="price"
+                            placeholder="Contoh: 175000"
+                            min="1"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="image">Foto Produk</label>
+
+                        <div class="upload-area">
+
+                            <label for="image" class="upload-label">
+                                <span class="upload-icon">📷</span>
+
+                                <strong>Pilih Foto Produk</strong>
+
+                                <small>JPG, PNG, WEBP maksimal 2 MB</small>
+                            </label>
+
+                            <input
+                                type="file"
+                                id="image"
+                                accept="image/jpeg,image/png,image/webp"
+                            >
+
+                            <img
+                                id="imagePreview"
+                                class="image-preview"
+                                alt="Preview foto produk"
+                                hidden
+                            >
+
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="form-group">
+                    <label for="description">Deskripsi Produk</label>
+
+                    <textarea
+                        id="description"
+                        placeholder="Masukkan deskripsi produk..."
+                    ></textarea>
+                </div>
+
+                <button type="submit" id="submitBtn">
+                    + TAMBAHKAN PRODUK
+                </button>
+
+                <p id="message" aria-live="polite"></p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <img src="images/logo-rd.png" alt="RD PART SHOP">
+
+        <h3>RD PART SHOP</h3>
+
+        <p>
+            Sparepart & Accessories
+        </p>
+
+        <p>
+            Solusi kebutuhan sparepart dan aksesoris motor Anda.
+        </p>
+
+        <p class="copyright">
+            © 2026 RD PART SHOP. All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
